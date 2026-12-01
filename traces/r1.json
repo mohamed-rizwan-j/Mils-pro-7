@@ -1,0 +1,30 @@
+{
+  "run_id": "b8d3e8c7-5830-4a15-97f5-a228cf6f7dd9",
+  "task": "Research vector databases and compare three approaches, citing sources.",
+  "student_number": "TEST-0028",
+  "report": "SOURCE NOTES:\nA Google result returned for this research task is titled ‘Vector Database Comparison’. [https://superlinked.com/vector-db-comparison].\nIts displayed search snippet states: ‘Compare 47+ vector databases across features, performance, and adoption. Filter by license, languages, index types. Data sourced from VectorHub.’. [https://superlinked.com/vector-db-comparison].\nA Google result returned for this research task is titled ‘My strategy for’. [https://www.reddit.com/r/LangChain/comments/170jigz/my_strategy_for_picking_a_vector_database_a/].\nIts displayed search snippet states: ‘I made this table to compare vector databases. My main criteria when choosing vector DB were the speed, scalability, developer’. [https://www.reddit.com/r/LangChain/comments/170jigz/my_strategy_for_picking_a_vector_database_a/].\nA Google result returned for this research task is titled ‘Comparison of 5’. [https://medium.com/@michael.hannecke/comparison-of-5-open-source-vector-databases-89fcce12578f].\nIts displayed search snippet states: ‘Comprehensive comparison of Milvus, Qdrant, Weaviate, Chroma, and FAISS vector databases with Python examples, detailed pros/cons, ...’. [https://medium.com/@michael.hannecke/comparison-of-5-open-source-vector-databases-89fcce12578f].\nA Google result returned for this research task is titled ‘Vector Database Comparison:’. [https://pecollective.com/tools/best-vector-databases/].\nIts displayed search snippet states: ‘Compare Pinecone, Weaviate, Chroma, Qdrant, and Milvus by hosting, cost, performance, and the RAG workloads each handles best.’. [https://pecollective.com/tools/best-vector-databases/].\nA Google result returned for this research task is titled ‘We Tried and’. [https://www.zenml.io/blog/vector-databases-for-rag].\nIts displayed search snippet states: ‘What are the Best Vector Databases for RAG Pipelines? 1. Pinecone 2. Turbopuffer 3. Redis 4. Weaviate 5. Qdrant 6.’. [https://www.zenml.io/blog/vector-databases-for-rag].\nA Google result returned for this research task is titled ‘Vector database comparison’. [https://docs.aws.amazon.com/prescriptive-guidance/latest/choosing-an-aws-vector-database-for-rag-use-cases/vector-db-comparison.html].\nIts displayed search snippet states: ‘Compare cost models and pricing considerations for AWS vector database options including Amazon Kendra, OpenSearch Service, RDS for PostgreSQL, DocumentDB,’. [https://docs.aws.amazon.com/prescriptive-guidance/latest/choosing-an-aws-vector-database-for-rag-use-cases/vector-db-comparison.html].\nA Google result returned for this research task is titled ‘Comparing the best’. [https://redis.io/blog/best-open-source-vector-databases-comparison/].\nIts displayed search snippet states: ‘See how Milvus, Weaviate, Qdrant, Chroma, pgvector, and Faiss compare on indexing, hybrid search, and licensing, and where a unified’. [https://redis.io/blog/best-open-source-vector-databases-comparison/].\nA Google result returned for this research task is titled ‘Best Vector Databases’. [https://www.firecrawl.dev/blog/best-vector-databases].\nIts displayed search snippet states: ‘Compare 20 vector databases with real performance benchmarks, honest trade-offs, and decision frameworks for choosing by scale, use case, ...’. [https://www.firecrawl.dev/blog/best-vector-databases].\nA Google result returned for this research task is titled ‘Vector Store vs.’. [https://www.couchbase.com/blog/vector-store-vs-vector-database-differences-and-similarities/].\nIts displayed search snippet states: ‘In essence, vector stores provide the basic functionality, while vector databases extend those capabilities into enterprise-grade systems ...’. [https://www.couchbase.com/blog/vector-store-vs-vector-database-differences-and-similarities/].\nThe Wikipedia result is titled ‘Vector database’. [https://en.wikipedia.org/wiki/Vector_database].\nIts page summary begins: ‘A vector database, vector store or vector search engine is a database that stores’. [https://en.wikipedia.org/wiki/Vector_database].\n\nSources:\nhttps://superlinked.com/vector-db-comparison\nhttps://www.reddit.com/r/LangChain/comments/170jigz/my_strategy_for_picking_a_vector_database_a/\nhttps://medium.com/@michael.hannecke/comparison-of-5-open-source-vector-databases-89fcce12578f\nhttps://pecollective.com/tools/best-vector-databases/\nhttps://www.zenml.io/blog/vector-databases-for-rag\nhttps://docs.aws.amazon.com/prescriptive-guidance/latest/choosing-an-aws-vector-database-for-rag-use-cases/vector-db-comparison.html\nhttps://redis.io/blog/best-open-source-vector-databases-comparison/\nhttps://www.firecrawl.dev/blog/best-vector-databases\nhttps://www.couchbase.com/blog/vector-store-vs-vector-database-differences-and-similarities/\nhttps://en.wikipedia.org/wiki/Vector_database",
+  "sources": [
+    "https://superlinked.com/vector-db-comparison",
+    "https://www.reddit.com/r/LangChain/comments/170jigz/my_strategy_for_picking_a_vector_database_a/",
+    "https://medium.com/@michael.hannecke/comparison-of-5-open-source-vector-databases-89fcce12578f",
+    "https://pecollective.com/tools/best-vector-databases/",
+    "https://www.zenml.io/blog/vector-databases-for-rag",
+    "https://docs.aws.amazon.com/prescriptive-guidance/latest/choosing-an-aws-vector-database-for-rag-use-cases/vector-db-comparison.html",
+    "https://redis.io/blog/best-open-source-vector-databases-comparison/",
+    "https://www.firecrawl.dev/blog/best-vector-databases",
+    "https://www.couchbase.com/blog/vector-store-vs-vector-database-differences-and-similarities/",
+    "https://en.wikipedia.org/wiki/Vector_database"
+  ],
+  "trace": [
+    {
+      "step": 1,
+      "tool": "serpapi_search",
+      "input": "vector databases comparison"
+    },
+    {
+      "step": 2,
+      "tool": "wikipedia",
+      "input": "vector databases"
+    }
+  ]
+}

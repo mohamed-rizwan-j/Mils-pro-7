@@ -1,0 +1,44 @@
+{
+  "run_id": "66ec3a64-2c8f-4f86-a51a-6b7e4edef914",
+  "task": "What is retrieval-augmented generation, and who introduced it? Cite sources.",
+  "student_number": "TEST-0028",
+  "report": "Retrieval-augmented generation (RAG) retrieves information from external sources and incorporates it into a generated response, as summarized by the returned Wikipedia page [https://en.wikipedia.org/wiki/Retrieval-augmented_generation]. The exact SerpAPI query returned the paper titled ‘Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks’ on arXiv and in the NeurIPS 2020 proceedings [https://arxiv.org/abs/2005.11401] [https://proceedings.neurips.cc/paper/2020/file/6b493230205f780e1bc26945df7481e5-Paper.pdf]. The paper’s authors are Patrick Lewis, Ethan Perez, Aleksandra Piktus, Fabio Petroni, Vladimir Karpukhin, Naman Goyal, Heinrich Küttler, Mike Lewis, Wen-tau Yih, Tim Rocktäschel, Sebastian Riedel, and Douwe Kiela [https://arxiv.org/abs/2005.11401] [https://dblp.org/rec/conf/nips/LewisPPPKGKLYR020] [https://www.studocu.com/row/document/university-of-business-and-technology/management-accounting/test-test-etest/101277165]. The arXiv result supplies the beginning of that author list, while the DBLP and additional returned author record provide the later names [https://arxiv.org/abs/2005.11401] [https://dblp.org/rec/conf/nips/LewisPPPKGKLYR020] [https://www.studocu.com/row/document/university-of-business-and-technology/management-accounting/test-test-etest/101277165]. Accordingly, the answer to who introduced this RAG formulation is the 2020 paper’s author team, led by first-listed author Patrick Lewis; the returned evidence does not support assigning the work to one sole author [https://arxiv.org/abs/2005.11401] [https://proceedings.neurips.cc/paper/2020/file/6b493230205f780e1bc26945df7481e5-Paper.pdf] [https://dblp.org/rec/conf/nips/LewisPPPKGKLYR020]. This identifies the named work and its full author group while keeping the distinction between the paper’s lead author and its coauthors [https://arxiv.org/abs/2005.11401] [https://dblp.org/rec/conf/nips/LewisPPPKGKLYR020] [https://www.studocu.com/row/document/university-of-business-and-technology/management-accounting/test-test-etest/101277165].\n\nSources:\nhttps://arxiv.org/abs/2005.11401\nhttps://proceedings.neurips.cc/paper/2020/file/6b493230205f780e1bc26945df7481e5-Paper.pdf\nhttps://dl.acm.org/doi/abs/10.5555/3495724.3496517\nhttps://ai.meta.com/research/publications/retrieval-augmented-generation-for-knowledge-intensive-nlp-tasks/\nhttps://arxiv.org/pdf/2005.11401\nhttps://www.bibsonomy.org/bibtex/28f276bff82adca75130b0fd6e9de1591/tobias.koopmann\nhttps://dblp.org/rec/conf/nips/LewisPPPKGKLYR020\nhttps://www.reddit.com/r/airag/comments/1c82u94/the_original_paper_retrievalaugmented_generation/\nhttps://scottyih.org/publication/2020-12-06-0085\nhttps://www.researchgate.net/publication/392486206_Retrieval_Augmented_Generation_RAG_Model\nhttps://www.studocu.com/row/document/university-of-business-and-technology/management-accounting/test-test-etest/101277165\nhttps://gamma.app/docs/Retrieval-Augmented-Generation-for-Knowledge-Intensive-NLP-Tasks-kfqj8r2m7p097wh\nhttps://web.endnote.com/citations/eyJkaXNwbGF5VGV4dCI6IihMZXdpcyBldCBhbC4sIDIwMjApIiwiY2l0YXRpb25zIjpbeyJkaXNwbGF5VGV4dCI6Ikxld2lzLCBQLiBTLiBILiBldCBhbCwgMjAyMCIsImJpYmxpb0NvbnRlbnQiOlt7InRpdGxlIjoiUmV0cmlldmFsLUF1Z21lbnRlZCBHZW5lcmF0aW9uIGZvciBLbm93bGVkZ2UtSW50ZW5zaXZlIE5MUCBUYXNrcyIsImdyb3VwR3VpZHMiOlsiN2Q0NGE4YjUtOTU5Zi00Zjk5LWI3NzAtNWYyMTg2YzdmMDE3Il0sInJlZmVyZW5jZVR5cGUiOiI2IiwicmVjb3JkU3RhdHVzIjoiYWN0aXZlIiwieWVhciI6IjIwMjAiLCJndWlkIjoiN2Y4NjNmZGUtOTIzNC00YTQ0LWE5NmItNDU3NzIwNDc4OGNlIiwiYXV0aG9ycyI6WyJMZXdpcywgUC4gUy4gSC4iLCJQZXJleiwgRS4iLCJQaWt0dXMsIEEuIiwiUGV0cm9uaSwgRi4iLCJLYXJwdWtoaW4sIFYuIiwiR295YWwsIE4uIiwiS8O8dHRsZXIsIEguIiwiTGV3aXMsIE0uIiwiWWloLCBXLiBULiIsIlJvY2t0w6RzY2hlbCwgVGltIiwiUmllZGVsLCBTZWJhc3RpYW4iLCJLaWVsYSwgRC4iXX1dLCJncm91cEd1aWRzIjpbIjdkNDRhOGI1LTk1OWYtNGY5OS1iNzcwLTVmMjE4NmM3ZjAxNyJdLCJndWlkIjoiN2Y4NjNmZGUtOTIzNC00YTQ0LWE5NmItNDU3NzIwNDc4OGNlIn1dfQ%3D%3D\nhttps://github.com/costadev00/RAG-paper-implementation-from-scratch\nhttps://www.studocu.com/es-ar/document/universidad-nacional-de-lujan/gestion-de-la-calidad-ii/rag-models-for-knowledge-intensive-nlp-tasks-insights-and-results/161258222\nhttps://research.rudrite.com/rag\nhttps://laramartin.net/interactive-fiction-class/presentations/Tran-RAG-for-Knowledge-Intensive-NLP.pdf\nhttps://dblp.org/pid/18/3348-1\nhttps://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+  "sources": [
+    "https://arxiv.org/abs/2005.11401",
+    "https://proceedings.neurips.cc/paper/2020/file/6b493230205f780e1bc26945df7481e5-Paper.pdf",
+    "https://dl.acm.org/doi/abs/10.5555/3495724.3496517",
+    "https://ai.meta.com/research/publications/retrieval-augmented-generation-for-knowledge-intensive-nlp-tasks/",
+    "https://arxiv.org/pdf/2005.11401",
+    "https://www.bibsonomy.org/bibtex/28f276bff82adca75130b0fd6e9de1591/tobias.koopmann",
+    "https://dblp.org/rec/conf/nips/LewisPPPKGKLYR020",
+    "https://www.reddit.com/r/airag/comments/1c82u94/the_original_paper_retrievalaugmented_generation/",
+    "https://scottyih.org/publication/2020-12-06-0085",
+    "https://www.researchgate.net/publication/392486206_Retrieval_Augmented_Generation_RAG_Model",
+    "https://www.studocu.com/row/document/university-of-business-and-technology/management-accounting/test-test-etest/101277165",
+    "https://gamma.app/docs/Retrieval-Augmented-Generation-for-Knowledge-Intensive-NLP-Tasks-kfqj8r2m7p097wh",
+    "https://web.endnote.com/citations/eyJkaXNwbGF5VGV4dCI6IihMZXdpcyBldCBhbC4sIDIwMjApIiwiY2l0YXRpb25zIjpbeyJkaXNwbGF5VGV4dCI6Ikxld2lzLCBQLiBTLiBILiBldCBhbCwgMjAyMCIsImJpYmxpb0NvbnRlbnQiOlt7InRpdGxlIjoiUmV0cmlldmFsLUF1Z21lbnRlZCBHZW5lcmF0aW9uIGZvciBLbm93bGVkZ2UtSW50ZW5zaXZlIE5MUCBUYXNrcyIsImdyb3VwR3VpZHMiOlsiN2Q0NGE4YjUtOTU5Zi00Zjk5LWI3NzAtNWYyMTg2YzdmMDE3Il0sInJlZmVyZW5jZVR5cGUiOiI2IiwicmVjb3JkU3RhdHVzIjoiYWN0aXZlIiwieWVhciI6IjIwMjAiLCJndWlkIjoiN2Y4NjNmZGUtOTIzNC00YTQ0LWE5NmItNDU3NzIwNDc4OGNlIiwiYXV0aG9ycyI6WyJMZXdpcywgUC4gUy4gSC4iLCJQZXJleiwgRS4iLCJQaWt0dXMsIEEuIiwiUGV0cm9uaSwgRi4iLCJLYXJwdWtoaW4sIFYuIiwiR295YWwsIE4uIiwiS8O8dHRsZXIsIEguIiwiTGV3aXMsIE0uIiwiWWloLCBXLiBULiIsIlJvY2t0w6RzY2hlbCwgVGltIiwiUmllZGVsLCBTZWJhc3RpYW4iLCJLaWVsYSwgRC4iXX1dLCJncm91cEd1aWRzIjpbIjdkNDRhOGI1LTk1OWYtNGY5OS1iNzcwLTVmMjE4NmM3ZjAxNyJdLCJndWlkIjoiN2Y4NjNmZGUtOTIzNC00YTQ0LWE5NmItNDU3NzIwNDc4OGNlIn1dfQ%3D%3D",
+    "https://github.com/costadev00/RAG-paper-implementation-from-scratch",
+    "https://www.studocu.com/es-ar/document/universidad-nacional-de-lujan/gestion-de-la-calidad-ii/rag-models-for-knowledge-intensive-nlp-tasks-insights-and-results/161258222",
+    "https://research.rudrite.com/rag",
+    "https://laramartin.net/interactive-fiction-class/presentations/Tran-RAG-for-Knowledge-Intensive-NLP.pdf",
+    "https://dblp.org/pid/18/3348-1",
+    "https://en.wikipedia.org/wiki/Retrieval-augmented_generation"
+  ],
+  "trace": [
+    {
+      "step": 1,
+      "tool": "serpapi_search",
+      "input": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks original paper authors 2020"
+    },
+    {
+      "step": 2,
+      "tool": "serpapi_search",
+      "input": "\"Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks\" authors Sebastian Riedel Tim Rocktaschel"
+    },
+    {
+      "step": 3,
+      "tool": "wikipedia",
+      "input": "Retrieval-Augmented Generation"
+    }
+  ]
+}

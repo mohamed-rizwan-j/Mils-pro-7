@@ -1,0 +1,29 @@
+{
+  "run_id": "e188dfff-1054-4a64-b3b7-02bc3fa32a4b",
+  "task": "What are the main export markets for Indian spices? Cite sources.",
+  "student_number": "TEST-0028",
+  "report": "SOURCE NOTES:\nA Google result returned for this research task is titled ‘Spices Board’. [https://www.indianspices.com/].\nIts displayed search snippet states: ‘The Board is an international link between the Indian exporters and the’. [https://www.indianspices.com/].\nA Google result returned for this research task is titled ‘Indian Spice Export Markets: Where’. [https://pratapenterprises.co.in/blog/indian-spice-export-markets].\nIts displayed search snippet states: ‘Important markets include the USA, China, UAE, Bangladesh, Saudi Arabia, the UK,’. [https://pratapenterprises.co.in/blog/indian-spice-export-markets].\nA Google result returned for this research task is titled ‘C Indian Spices | Indian’. [https://indianspiceexports.com/].\nIts displayed search snippet states: ‘C Indian Spices is a trusted Indian spice exporter supplying premium dry’. [https://indianspiceexports.com/].\nA Google result returned for this research task is titled ‘Spices Industry and Export in’. [https://www.ibef.org/exports/spice-industry-india].\nIts displayed search snippet states: ‘India's spices exports stood at US$ 1,098.48 million during April-June 2026-27, significantly’. [https://www.ibef.org/exports/spice-industry-india].\nA Google result returned for this research task is titled ‘Top spice exporting states in’. [https://www.facebook.com/tradologie/videos/top-spice-exporting-states-in-india/1437432987907113/].\nIts displayed search snippet states: ‘India's spice exports have crossed the $4.7 Billion mark, reaching over 200’. [https://www.facebook.com/tradologie/videos/top-spice-exporting-states-in-india/1437432987907113/].\nA Google result returned for this research task is titled ‘Trade Information and Statistics’. [https://www.indianspices.com/box2info.html].\nIts displayed search snippet states: ‘The major export destinations for Indian spices are USA(14%), China (12%), UAE(9%),’. [https://www.indianspices.com/box2info.html].\nA Google result returned for this research task is titled ‘\"How to Export Spices from’. [https://www.instagram.com/reel/Dah1VF2imJW/?hl=en].\nIts displayed search snippet states: ‘Markets such as the USA, UAE, Saudi Arabia, the UK, Germany, and’. [https://www.instagram.com/reel/Dah1VF2imJW/?hl=en].\nA Google result returned for this research task is titled ‘MANDATORY TESTS FOR EXPORT’. [https://indianspices.org.in/ESS_V2/mapping_list.php].\nIts displayed search snippet states: ‘Mandatory Sampling & Testing of export consignments of Spices & Spice products’. [https://indianspices.org.in/ESS_V2/mapping_list.php].\nThe Wikipedia result is titled ‘Spices Board of India’. [https://en.wikipedia.org/wiki/Spices_Board_of_India].\nIts page summary begins: ‘The Spices Board is the Indian government regulatory and export promotion agency for Indian’. [https://en.wikipedia.org/wiki/Spices_Board_of_India].\n\nSources:\nhttps://www.indianspices.com/\nhttps://pratapenterprises.co.in/blog/indian-spice-export-markets\nhttps://indianspiceexports.com/\nhttps://www.ibef.org/exports/spice-industry-india\nhttps://www.facebook.com/tradologie/videos/top-spice-exporting-states-in-india/1437432987907113/\nhttps://www.indianspices.com/box2info.html\nhttps://www.instagram.com/reel/Dah1VF2imJW/?hl=en\nhttps://indianspices.org.in/ESS_V2/mapping_list.php\nhttps://en.wikipedia.org/wiki/Spices_Board_of_India",
+  "sources": [
+    "https://www.indianspices.com/",
+    "https://pratapenterprises.co.in/blog/indian-spice-export-markets",
+    "https://indianspiceexports.com/",
+    "https://www.ibef.org/exports/spice-industry-india",
+    "https://www.facebook.com/tradologie/videos/top-spice-exporting-states-in-india/1437432987907113/",
+    "https://www.indianspices.com/box2info.html",
+    "https://www.instagram.com/reel/Dah1VF2imJW/?hl=en",
+    "https://indianspices.org.in/ESS_V2/mapping_list.php",
+    "https://en.wikipedia.org/wiki/Spices_Board_of_India"
+  ],
+  "trace": [
+    {
+      "step": 1,
+      "tool": "serpapi_search",
+      "input": "Indian spice export markets"
+    },
+    {
+      "step": 2,
+      "tool": "wikipedia",
+      "input": "Indian spice export"
+    }
+  ]
+}
