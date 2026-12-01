@@ -4,6 +4,9 @@ import json, re
 from pathlib import Path
 from sqlalchemy import create_engine, inspect, text
 from sqlalchemy.pool import StaticPool
+from langchain_core.chat_history import InMemoryChatMessageHistory
+from langchain_core.prompts import ChatPromptTemplate, MessagesPlaceholder
+from langchain_core.runnables.history import RunnableWithMessageHistory
 from src.config import DATABASE_URL, ROOT, chat_model
 
 def _engine():
@@ -72,6 +75,29 @@ def _validate_assignment_sql(question: str, sql: str, history: list[dict]) -> No
 class SqlChain:
     def __init__(self,llm=None,database_engine=None):
         self.engine=database_engine or _engine(); self.llm=llm or chat_model(); self.history=[]
+        # LangChain message history is the model-facing conversation memory. The
+        # structured ``history`` list below remains useful for deterministic SQL
+        # checks that inherit filters from previous turns.
+        self.memory=InMemoryChatMessageHistory()
+        prompt=ChatPromptTemplate.from_messages([
+            ("system","{prompt}"),
+            MessagesPlaceholder(variable_name="chat_history"),
+            ("human","{question}"),
+        ])
+        self.chain=RunnableWithMessageHistory(
+            prompt | self.llm,
+            lambda _session_id:self.memory,
+            input_messages_key="question",
+            history_messages_key="chat_history",
+        )
+
+    def _invoke_model(self,prompt:str,question:str):
+        """Invoke the LangChain prompt/model chain with this chat's memory."""
+        return self.chain.invoke(
+            {"prompt":prompt,"question":question},
+            config={"configurable":{"session_id":"midstone-sql-chat"}},
+        )
+
     def ask(self,question:str)->dict:
         available=set(inspect(self.engine).get_table_names())
         # Use assignment schema relationships and prior turns to expose only relevant tables.
@@ -101,7 +127,7 @@ class SqlChain:
                 if country: constraints.append(f"Include customers.country = '{country}' exactly.")
                 if year: constraints.append(f"Include orders.order_date >= '{year}-01-01' and orders.order_date < '{int(year)+1}-01-01'.")
                 request=prompt+f"\n\nPrevious SQL was rejected: {failure}. " + " ".join(constraints) + " Return a corrected JSON object containing only one SELECT statement."
-            reply=self.llm.invoke(request).content
+            reply=self._invoke_model(request,question).content
             match=re.search(r"\{.*\}",str(reply),re.S)
             if not match: failure="Model did not return JSON containing SQL."; continue
             sql=json.loads(match.group()).get("sql","").strip()
@@ -121,6 +147,12 @@ class SqlChain:
             answer=f"{rows[0][0]} was the highest-revenue product, with revenue {rows[0][1]:.2f}."
         else:
             answer=f"The query returned {len(rows)} rows."
+        # RunnableWithMessageHistory stores the question and generated SQL
+        # response. Append the real database outcome so later turns can use it.
+        self.memory.add_ai_message(
+            "Executed SQL: "+sql+"\nDatabase result: "+json.dumps(rows,default=str)+
+            "\nAnswer: "+answer
+        )
         self.history.extend([{"question":question,"sql":sql,"answer":answer,"answer_value":val,"tables":tables}])
         return {"question":question,"sql":sql,"tables":tables,"answer_value":val,"answer":answer}
 
