@@ -18,6 +18,26 @@ The default `DATABASE_URL` is `sqlite:///data/midstone2.db`. Run `python -m src.
 
 P4 uses `indexes/faiss.index` and `indexes/chunks.json` from Midstone 6. Embeddings use `sentence-transformers/all-MiniLM-L6-v2`. P5 uses the local Ollama model for tool selection and reporting, actual SerpAPI Google Search and Wikipedia tools, a maximum of six tool calls and two searches per task, a reusable non-secret SerpAPI result cache at `data/serpapi_search_cache.json`, and SQLite history in ignored `agent_history.db`. Traces are written to `traces/` only after validation. Run all three tasks with `python run_g07.py research` after configuring `.env`.
 
-## Current submission status
+## Architecture and outputs
 
-The current workspace is not a Git repository, so branch and commit state cannot be verified here. The actual SerpAPI key and student register number must be set in the local `.env` before generating the three live traces. Automated P5 tests use isolated fakes to verify tool limits, cache behavior, error handling, trace checks, and transactional history; they do not replace live API verification.
+- `src/sql_chain.py` inspects the configured sales database, builds a schema-limited prompt, carries prior turns as conversation context, validates generated SQL as read-only, and answers from executed database rows.
+- `src/retriever.py` loads the existing Midstone 6 FAISS index and chunk metadata, retrieves LangChain `Document` objects with preserved source metadata, and asks Ollama to answer from those excerpts with citations.
+- `src/agent.py` uses Ollama tool calling to select the SerpAPI and Wikipedia tools. It records each executed tool input and output with its research run in `agent_history.db` and writes validated trace JSON to `traces/`.
+- `g07_sql_chat.json` contains the three-turn SQL conversation. `traces/r1.json`, `traces/r2.json`, and `traces/r3.json` contain the required research reports, sources, and tool-call traces.
+
+The local-only `.env` holds the SerpAPI credential and student register number. The `.env.example` contains empty credential and register fields. `.gitignore` excludes `.env`, SQLite databases, local sales data, FAISS runtime assets, caches, and Python-generated files; keep those local files out of commits.
+
+## Verification
+
+Run the automated checks from the project root:
+
+```powershell
+python -m compileall -q src tests
+python -m pytest -v
+```
+
+The tests cover SQL read-only validation and conversational context, FAISS retrieval and grounded answers, research tool limits and failures, trace validation, and SQLite run/step recording. Live SerpAPI calls require a valid key in `.env`; local LLM and embedding checks require Ollama and the configured model to be available.
+
+## GitHub submission
+
+The implementation is maintained on `g07-chains-agent`. The required source files, tests, non-secret environment example, documentation, and three trace JSON files belong in version control. Do not add `.env`, `agent_history.db`, the sales database, copied Midstone 6 index files, the SerpAPI cache, or other machine-local data. Review the branch diff before opening a pull request, and use GitHub's **Create a merge commit** option when the assignment requires a merge commit.
